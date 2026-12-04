@@ -1,12 +1,8 @@
-public record Dice(int sides, int mod) {
+namespace DndBattler;
 
-    public int roll()
-    {
-        return Random.Shared.Next(1, (sides + 1)) + mod;
-    }
+public record Dice(int Sides, int Mod)
+{
+    public int Roll() => Roll(Mod);
 
-    public int roll(int mod)
-    {
-        return Random.Shared.Next(1, (sides + 1)) + mod;
-    }
+    public int Roll(int mod) => Random.Shared.Next(1, Sides + 1) + mod;
 }
