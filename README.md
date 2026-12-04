@@ -2,12 +2,14 @@
 
 A C# program that simulates battles between D&D characters in a style similar to Pokémon battles.
 
+All types are in the `DndBattler` namespace.
+
 ## Dice
 
-The `Dice` record represents a die with a specified number of sides and an optional default modifier (0 if not given).
+The `Dice` record represents a die with a number of sides and a default modifier.
 
 ```csharp
-Dice d20 = new Dice(20);
+Dice d20 = new Dice(20, 0);
 Dice sword = new Dice(8, 3); // a d8 that adds 3 by default
 ```
 
